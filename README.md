@@ -83,7 +83,13 @@ Application to locate nearby EV charging stations and identify optimal locations
 
 🔗 [View Repository](https://github.com/Sukanth18/EV-Charging-Station-Finder-and-Placement)
 
-### 4. Supermarket Operations Telegram Bot
+### 4. TravelMate – AI-Powered Travel Planning Platform
+
+An AI-powered travel planning application that generates personalised travel itineraries, supports multiple languages and provides voice-based responses. Includes travel recommendations, itinerary generation and a travel journal for saving trip details.
+
+🔗 [View Repository](https://github.com/Sukanth18/TravelMate-AI)
+
+### 5. Supermarket Operations Telegram Bot
 Telegram-based application for managing supermarket operations.
 
 🔗 [View GitHub](https://github.com/Sukanth18)
