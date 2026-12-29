@@ -78,7 +78,7 @@ Deep learning-based system for identifying manipulated videos using ResNet50, Bi
 
 🔗 [View Repository](https://github.com/Sukanth18/Deepfake_Detection)
 
-### 3. EV Charging Station Finder
+### 3. EV Charging Station Finder & Optimal Placement
 Application to locate nearby EV charging stations and identify optimal locations for new stations.
 
 🔗 [View Repository](https://github.com/Sukanth18/EV-Charging-Station-Finder-and-Placement)
